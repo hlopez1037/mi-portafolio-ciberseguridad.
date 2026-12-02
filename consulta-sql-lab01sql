@@ -1,0 +1,15 @@
+-- Laboratorio 1: Realizar una consulta SQL (Curso 4, Modulo 4)
+
+-- Tarea 1: Dispositivos y parches de SO
+SELECT device_id, operating_system, OS_patch_date
+FROM machines;
+
+-- Tarea 2: Inicios de sesion fuera de USA
+SELECT *
+FROM log_in_attempts
+WHERE country != 'USA';
+
+-- Tarea 3: Ordenar registros por fecha y hora
+SELECT *
+FROM log_in_attempts
+ORDER BY login_date, login_time;
