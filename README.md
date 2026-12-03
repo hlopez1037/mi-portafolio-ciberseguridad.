@@ -12,7 +12,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 ### 💻 Análisis Técnico Defensivo
 * [Análisis de la Estructura y Seguridad de las Redes](./03-seguridad-redes/README.md)
 * [Gestión de Permisos de Archivo con Comandos de Linux](./04-permisos-linux/README.md)
-* [Aplicación de Filtros a Consultas SQL y Laboratorios Linux](recursos/laboratorios-linux-y-sql.md)
+* [Aplicación de Filtros a Consultas SQL y Laboratorios Linux](recursos/1.%20laboratorios-linux-y-sql.md)
+
 
 
 ### 🚨 Respuesta a Incidentes y Logs
