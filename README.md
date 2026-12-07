@@ -7,7 +7,7 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 ### 🛡️ Auditoría y Gestión de Riesgos
 * [Realización de una Auditoría de Seguridad](./01-auditoria-seguridad/README.md)
 * [Identificación de Vulnerabilidades para un Pequeño Negocio (B2B)](./02-vulnerabilidades-b2b/README.md)
-* [Evaluación y Calificación de Riesgos Bancarios (Risk Register)](./ruta-donde-guardaste/registro-riesgos-banco.md)
+* [Evaluación y Calificación de Riesgos Bancarios (Risk Register)](./recursos/registro-riesgos-banco.md)
 
 
 
