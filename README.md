@@ -9,6 +9,7 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Identificación de Vulnerabilidades para un Pequeño Negocio (B2B)](./02-vulnerabilidades-b2b/README.md)
 * [Evaluación y Calificación de Riesgos Bancarios (Risk Register)](./recursos/registro-riesgos-banco.md)
 * [Investigación de Incidente: Controles de Acceso (AAA)](./recursos/analisis-control-acceso-aaa.md)
+* [Informe de Evaluación de Vulnerabilidades (NIST SP 800-30)](./recursos/evaluacion-vulnerabilidades-nist.md)
 
 
 
