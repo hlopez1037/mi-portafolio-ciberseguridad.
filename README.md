@@ -23,10 +23,7 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Informe de Evaluación de Vulnerabilidades (NIST SP 800-30)](./recursos/2.%20evaluacion-vulnerabilidades-nist.md)
 * [Análisis de Riesgos y Ataques de Señuelo USB](./recursos/06-analisis-usb-baiting/README.md)
 * [Taxonomía de Malware y Guía de Detección para Analistas SOC](./recursos/taxonomia-malware-deteccion.md)
-
-
-
-
+* [Matriz de Cumplimiento y Mapeo de Controles (ISO 27001 & SOC 2)](./recursos/mapeo-controles-iso27001-soc2.md)
 
 
 
