@@ -10,7 +10,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Evaluación y Calificación de Riesgos Bancarios (Risk Register)](./recursos/registro-riesgos-banco.md)
 * [Investigación de Incidente: Controles de Acceso (AAA)](./recursos/analisis-control-acceso-aaa.md)
 * [Informe de Evaluación de Vulnerabilidades (NIST SP 800-30)](./recursos/2.%20evaluacion-vulnerabilidades-nist.md)
-* [Análisis de Riesgos y Ataques de Señuelo USB](./recursos/-%2006-analisis-usb-baiting/README.md)
+* [Análisis de Riesgos y Ataques de Señuelo USB](./recursos/06-analisis-usb-baiting/README.md)
+
 
 
 
