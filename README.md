@@ -2,6 +2,17 @@
 Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 # Mi Portafolio de Ciberseguridad
 
+# Mi Portafolio de Ciberseguridad
+
+> **Auditoría de TI | Gobierno, Riesgo y Cumplimiento (GRC) | Ciberseguridad e IA**
+>
+> Profesional con sólida experiencia en **auditoría y control interno**, especializado en la transición hacia **GRC y Seguridad de la Información**. Certificado en **Ciberseguridad de Google** e **Inteligencia Artificial de Google**, con enfoque práctico en evaluación de riesgos (NIST SP 800-30), cumplimiento normativo (ISO/IEC 27001, SOC 2), auditoría de controles de acceso y uso de IA para optimizar la revisión documental y de evidencias.
+>
+> * Experienced **Auditor** transitioning into **IT Audit & GRC (Governance, Risk, and Compliance)**. Certified in **Google Cybersecurity** and **Google AI**, specializing in risk assessments (NIST SP 800-30), control mapping (ISO 27001 / SOC 2), access control auditing, and AI-assisted compliance workflows.*
+🔗 **Contacto / LinkedIn:** [Henry Lopez](https://linkedin.com)
+
+
+
 ## 📁 Proyectos del Portafolio
 
 ### 🛡️ Auditoría y Gestión de Riesgos
