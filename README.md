@@ -1,8 +1,6 @@
 # mi-portafolio-ciberseguridad.
 Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
-# Mi Portafolio de Ciberseguridad
 
-# Mi Portafolio de Ciberseguridad
 
 > **Auditoría de TI | Gobierno, Riesgo y Cumplimiento (GRC) | Ciberseguridad e IA**
 >
