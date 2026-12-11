@@ -23,6 +23,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Taxonomía de Malware y Guía de Detección para Analistas SOC](./recursos/taxonomia-malware-deteccion.md)
 * [Matriz de Cumplimiento y Mapeo de Controles (ISO 27001 & SOC 2)](./recursos/mapeo-controles-iso27001-soc2.md)
 * [Modelado de Amenazas con Marco PASTA (App E-Commerce)](./recursos/threat-modeling-pasta-sneaker-app/README.md)
+* [Diario de Respuesta a Incidentes: Ataque de Ransomware (Metodología 5 W)](./recursos/diario-respuesta-incidentes-ransomware.md)
+
 
 
 
