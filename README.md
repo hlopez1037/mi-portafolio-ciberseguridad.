@@ -35,6 +35,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Análisis de la Estructura y Seguridad de las Redes](./03-seguridad-redes/README.md)
 * [Gestión de Permisos de Archivo con Comandos de Linux](./04-permisos-linux/README.md)
 * [Aplicación de Filtros a Consultas SQL para Auditoría](./05-filtros-sql/README.md)
+* [Análisis de Tráfico de Red e Inspección de Paquetes con Wireshark](recursos/analisis-paquetes-wireshark.md)
+
 
 
 
