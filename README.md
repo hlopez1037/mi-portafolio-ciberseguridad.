@@ -27,10 +27,6 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 
 
 
-
-
-
-
 ### 💻 Análisis Técnico Defensivo
 * [Análisis de la Estructura y Seguridad de las Redes](./03-seguridad-redes/README.md)
 * [Gestión de Permisos de Archivo con Comandos de Linux](./04-permisos-linux/README.md)
@@ -44,6 +40,7 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 
 ### 🚨 Respuesta a Incidentes y Logs
 * [Diario de Respuesta a Incidentes: Ataque de Ransomware (Metodología 5 W)](./recursos/diario-respuesta-incidentes-ransomware.md)
+* [Guía Técnica de Interpretación de Formatos de Registro (Logs) para Análisis SOC](recursos/guia-formatos-registros-logs.md)
 - **Importación y Análisis Sintáctico de Archivos de Texto (Logs)** *(Próximamente)*
 
 ### 💼 Perfil Profesional
