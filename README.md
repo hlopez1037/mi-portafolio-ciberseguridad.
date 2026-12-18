@@ -34,6 +34,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Análisis de Tráfico de Red e Inspección de Paquetes con Wireshark](recursos/analisis-paquetes-wireshark.md)
 * [Captura y Análisis de Tráfico de Red en Linux con tcpdump](recursos/captura-analisis-tcpdump.md)
 * [Detección y Prevención de Intrusiones (IDS/IPS/NSM) con Suricata](recursos/arquitectura-reglas-suricata-ids-ips.md)
+* [Detección de Intrusiones y Análisis de Alertas con Suricata y jq](recursos/laboratorio-reglas-alertas-suricata-jq.md)
+
 
 
 
