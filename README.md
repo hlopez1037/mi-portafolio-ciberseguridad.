@@ -37,7 +37,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Detección de Intrusiones y Análisis de Alertas con Suricata y jq](recursos/laboratorio-reglas-alertas-suricata-jq.md)
 
 
-
+### Python
+* [Sentencias Condicionales y Operadores Lógicos en Python](recursos/condicionales-operadores-python.md)
 
 
 
