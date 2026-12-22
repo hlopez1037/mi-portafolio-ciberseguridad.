@@ -1,4 +1,4 @@
-# mi-portafolio-ciberseguridad.
+# MI PORTAFOLIO DE CIBERSEGURIDAD
 Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 
 
@@ -40,6 +40,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 ### Python
 * [Sentencias Condicionales y Operadores Lógicos en Python](recursos/condicionales-operadores-python.md)
 * [Instrucciones Iterativas (Bucles for y while) en Python](recursos/bucles-iteraciones-python.md)
+* [Funciones, Parámetros y Alcance de Variables en Python](recursos/python-funciones-variables-alcance.md)
+
 
 
 
