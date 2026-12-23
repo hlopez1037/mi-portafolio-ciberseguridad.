@@ -53,6 +53,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Pilares de Automatización y Manejo de Archivos de Registro en Python](recursos/automatizacion-y-archivos-python.md)
 * [Lectura y Escritura de Archivos de Registro (Logs) en Python](recursos/lectura-escritura-archivos-python.md)
 * [Algoritmo para Actualizaciones de Archivos en Python (Control de Acceso IP)](recursos/algoritmo-actualizacion-archivos-python.md)
+* [Depuración de Código y Manejo de Errores en Python](recursos/depuracion-errores-python-seguridad.md)
+
 
 
 
