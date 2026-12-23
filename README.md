@@ -47,14 +47,6 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Manipulación y Validación de Cadenas de Texto en Python para Ciberseguridad](recursos/analisis-cadenas-python.md)
 
 
-
-
-
-
-
-
-
-
 ### 🚨 Respuesta a Incidentes y Logs
 * [Diario de Respuesta a Incidentes: Ataque de Ransomware (Metodología 5 W)](./recursos/diario-respuesta-incidentes-ransomware.md)
 * [Guía Técnica de Interpretación de Formatos de Registro (Logs) para Análisis SOC](recursos/guia-formatos-registros-logs.md)
