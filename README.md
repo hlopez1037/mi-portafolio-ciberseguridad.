@@ -44,6 +44,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Funciones Integradas de Python para Análisis de Seguridad](recursos/python-funciones-integradas.md)
 * [Módulos y Bibliotecas de Python para Ciberseguridad](recursos/python-modulos-bibliotecas.md)
 * [Guía de Estilo PEP 8, Legibilidad y Sintaxis Segura en Python](recursos/python-pep8-sintaxis-legibilidad.md)
+* [Gestión de Listas en Python para Control de Accesos (IAM) y Ciberseguridad](recursos/gestion-listas-python.md)
+
   
 
 
