@@ -46,9 +46,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Guía de Estilo PEP 8, Legibilidad y Sintaxis Segura en Python](recursos/python-pep8-sintaxis-legibilidad.md)
 * [Gestión de Listas en Python para Control de Accesos (IAM) y Ciberseguridad](recursos/gestion-listas-python.md)
 * [Expresiones Regulares (Regex) en Python para Análisis de Logs y Ciberseguridad](recursos/expresiones-regulares-python.md)
+* [DevSecOps: Automatización de Seguridad en Pipelines CI/CD con Python](recursos/automatizacion-seguridad-cicd-python.md)
 
-
-  
 
 
 ### 🚨 Respuesta a Incidentes y Logs
