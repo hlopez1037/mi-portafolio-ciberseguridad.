@@ -48,6 +48,8 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Expresiones Regulares (Regex) en Python para Análisis de Logs y Ciberseguridad](recursos/expresiones-regulares-python.md)
 * [DevSecOps: Automatización de Seguridad en Pipelines CI/CD con Python](recursos/automatizacion-seguridad-cicd-python.md)
 * [Pilares de Automatización y Manejo de Archivos de Registro en Python](recursos/automatizacion-y-archivos-python.md)
+* [Lectura y Escritura de Archivos de Registro (Logs) en Python](recursos/lectura-escritura-archivos-python.md)
+
 
 
 
