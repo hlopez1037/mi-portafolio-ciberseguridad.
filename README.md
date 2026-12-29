@@ -66,9 +66,10 @@ Proyectos y laboratorios del Certificado de Ciberseguridad de Google.
 * [Playbook de Respuesta a Incidentes: Phishing y Compromiso de Correo (BEC)](recursos/playbook-respuesta-incidentes-phishing-bec.md)
 * [Investigación de Fuerza Bruta y Escalada de Privilegios (Análisis de Logs)](recursos/investigacion-fuerza-bruta-escalada-privilegios.md)
 * [Importación y Análisis Sintáctico de Archivos de Texto (Logs) en Python](recursos/importacion-analisis-sintactico-logs-python.md)
-* [Inteligencia Artificial en Ciberseguridad](recursos/Inteligencia Artificial en Ciberseguridad.md)
- 
+  
 
 ### 💼 Perfil Profesional
 -  [Declaración Profesional](Professional%20Statement.md)
+-  [Inteligencia Artificial en Ciberseguridad: Estrategia de Apoyo en Defensa y GRC](recursos/inteligencia-artificial-ciberseguridad-grc.md)
+
 
